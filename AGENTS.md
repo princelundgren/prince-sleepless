@@ -14,8 +14,8 @@ Everything in this repository is public: code, docs, commit messages, issues and
 - **Never install or run a build on a Mac whose sleep is disabled on purpose.** The helper clears the
   flag at every boot.
 - **Changes land through a pull request**, with signed commits.
-- **CI runs on GitHub's `xcode-27` runner.** Every action is pinned by full commit SHA, except the
-  AI review (`.github/workflows/ai-review.yml`): it calls
+- **CI runs on GitHub's `xcode-27` runner, with Xcode 27.3 selected.** Every action is
+  pinned by full commit SHA, except the AI review (`.github/workflows/ai-review.yml`): it calls
   `princelundgren/prince-gemini-pr-review-workflow/.github/workflows/ai-review.yml` at its
   moving `v1` tag, since only that repository's maintainer can move its `v*` tags. It reviews the
   maintainer's events on a ready pull request and skips anyone else's, and the called
