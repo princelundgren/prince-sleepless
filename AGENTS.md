@@ -16,7 +16,7 @@ Everything in this repository is public: code, docs, commit messages, issues and
 - **Changes land through a pull request**, with signed commits.
 - **CI runs on GitHub's `xcode-27` runner, with Xcode 27.3 selected.** Every action is
   pinned by full commit SHA, except the AI review (`.github/workflows/ai-review.yml`): it calls
-  `princelundgren/prince-gemini-pr-review-workflow/.github/workflows/ai-review.yml` at its
+  `princelundgren/prince-ai-review-workflow/.github/workflows/ai-review.yml` at its
   moving `v1` tag, since only that repository's maintainer can move its `v*` tags. It reviews the
   maintainer's events on a ready pull request and skips anyone else's, and the called
   workflow reads its secret from AWS Systems Manager over GitHub OIDC, so this repository holds a
