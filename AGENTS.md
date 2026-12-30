@@ -14,7 +14,10 @@ Everything in this repository is public: code, docs, commit messages, issues and
 - **Never install or run a build on a Mac whose sleep is disabled on purpose.** The helper clears the
   flag at every boot.
 - **Changes land through a pull request**, with signed commits.
-- **CI runs on GitHub's `xcode-27` runner, with Xcode 27.3 selected.** Every action is
+- **CI runs on the maintainer's self-hosted pool `prince-sleepless-macos`**, a fresh macOS VM per
+  job with Xcode 27.3 selected, no secrets on CI jobs and no local network. A fork's pull request gets
+  no macOS run: the pool refuses its job. No macOS job goes to a GitHub-hosted runner, and none is
+  moved back; CodeQL's Swift scan moves next. Every action is
   pinned by full commit SHA, except the AI review (`.github/workflows/ai-review.yml`): it calls
   `princelundgren/prince-ai-review-workflow/.github/workflows/ai-review.yml` at its
   moving `v1` tag, since only that repository's maintainer can move its `v*` tags. It reviews the
