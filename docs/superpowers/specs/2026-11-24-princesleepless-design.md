@@ -352,8 +352,9 @@ launch at login, the helper's status, Check for Update, the version and a GitHub
 - Secrets in that environment, set again from the password manager: GitHub can't copy secrets
   between repositories. The Developer ID certificate, App Store Connect key and Sparkle key are
   reused where they can hold the new app.
-- CI on the maintainer's self-hosted pool `prince-sleepless-macos`, a fresh macOS VM per job; a
-  fork's pull request gets no macOS run, since the pool refuses its job, and no macOS job is moved
+- macOS jobs on the maintainer's self-hosted pools, a fresh macOS VM per job:
+  `prince-sleepless-macos` for CI and `prince-sleepless-codeql` for CodeQL's Swift scan; a
+  fork's pull request gets no macOS run, since the pools refuse its job, and no macOS job is moved
   back to a GitHub-hosted runner once it has left. Actions pinned by full commit SHA; Dependabot
   for Actions and the core package; CodeQL for Swift and the workflows.
 
