@@ -1,7 +1,7 @@
 ---
 status: building
 governs: [PrinceSleepless/**, PrinceSleeplessCore/**, scripts/**, .github/workflows/**, .github/dependabot.yml]
-verified: 2026-11-25
+verified: 2027-01-01
 ---
 
 # PrinceSleepless: design
@@ -335,7 +335,7 @@ launch at login, the helper's status, Check for Update, the version and a GitHub
 
 - Based on prince-clockin's `release.yml`: on a version tag on `main`, build, sign with Developer
   ID, notarize with `notarytool`, staple, and publish the DMG and the Sparkle appcast under
-  `https://updates.princelundgren.com/princesleepless/`.
+  `https://updates.princeworks.app/princesleepless/`.
 - Unlike prince-clockin's, it signs the helper first: Developer ID, `--options runtime --timestamp`,
   its identifier from the `Info.plist` embedded in its binary; and it drops prince-clockin's Apple
   Events entitlement check. Neither the app nor the helper carries an entitlement.
